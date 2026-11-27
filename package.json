@@ -1,0 +1,42 @@
+{
+  "name": "@directory/common",
+  "version": "1.0.9",
+  "description": "Common library for microservices (errors, middlewares, events)",
+  "main": "./build/indesx.js",
+  "types": "./build/index.d.ts",
+  "files": [
+    "build/**/*"
+  ],
+  "scripts": {
+    "clean": "del-cli ./build/*",
+    "build": "npm run clean && tsc",
+    "pub": "npm run build && git add . && git commit -m \"Updates\" && npm version patch && git push --follow-tags",
+    "pub:minor": "npm run build && git add . && git commit -m \"Updates\" && npm version minor && git push --follow-tags",
+    "pub:major": "npm run build && git add . && git commit -m \"Updates\" && npm version major && git push --follow-tags",
+    "prepare": "npm run build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cookie-session": "^2.0.0",
+    "express": "^4.17.3",
+    "express-validator": "^6.14.0",
+    "jsonwebtoken": "^8.5.1",
+    "@nats-io/jetstream": "^3.4.0",
+    "@nats-io/nats-core": "^3.4.0",
+    "@nats-io/transport-node": "^3.4.0",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "del-cli": "^4.0.1",
+    "typescript": "^4.8.4",
+    "@types/node": "^22.10.2",
+    "@types/cookie-session": "^2.0.44",
+    "@types/express": "^4.17.13",
+    "@types/jsonwebtoken": "^8.5.8"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
