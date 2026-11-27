@@ -13,3 +13,7 @@ export * from "./middlewares/validate-request";
 
 export * from "./events/base-listener";
 export * from "./events/base-publisher";
+export * from "./events/file-created-event";
+export * from "./events/file-deleted-event";
+export * from "./events/file-deleted-success-event";
+export * from "./events/user-created-event";
