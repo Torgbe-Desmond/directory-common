@@ -1,6 +1,6 @@
 import { Subjects } from "./subjects";
 
-export interface DirectoryCreatedEvent {
+export interface CreateDirectoryEvent {
   subject: Subjects.DirectoryCreated;
   data: {
     userId: string;

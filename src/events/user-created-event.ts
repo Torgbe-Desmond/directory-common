@@ -5,5 +5,6 @@ export interface UserCreatedEvent {
   data: {
     userId: string;
     email: string;
+    rootDirectoryId: string;
   };
 }
