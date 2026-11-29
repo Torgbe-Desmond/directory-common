@@ -1,6 +1,6 @@
 {
   "name": "@directory/common",
-  "version": "1.0.17",
+  "version": "1.0.18",
   "description": "Common library for microservices (errors, middlewares, events)",
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
