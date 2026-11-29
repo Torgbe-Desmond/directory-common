@@ -17,5 +17,6 @@ export * from "./events/file-created-event";
 export * from "./events/file-deleted-event";
 export * from "./events/file-deleted-success-event";
 export * from "./events/user-created-event";
+export * from "./events/directory-created-event";
 
 export * from "./events/subjects";

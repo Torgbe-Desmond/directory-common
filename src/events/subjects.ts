@@ -4,4 +4,6 @@ export enum Subjects {
   FileDeletedSucess = "file-deleted.success",
 
   UserCreated = "user.created",
+
+  DirectoryCreated = "directory.created",
 }
