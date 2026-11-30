@@ -9,5 +9,7 @@ export interface FileCreatedEvent {
     userId: string;
     mimetype: string;
     size: number;
+    publicId: string;
+    resourceType: "image" | "video" | "raw" | "auto";
   };
 }
