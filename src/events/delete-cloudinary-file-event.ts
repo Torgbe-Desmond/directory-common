@@ -5,5 +5,5 @@ export interface DeleteCloudinaryFileEvent {
   data: {
     publicId: string;
     resourceType: "image" | "video" | "raw" | "auto";
-  };
+  }[];
 }
