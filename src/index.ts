@@ -18,5 +18,6 @@ export * from "./events/file-deleted-event";
 export * from "./events/user-created-event";
 export * from "./events/create-directory-event";
 export * from "./events/delete-cloudinary-file-event";
+export * from "./events/ensure-stream";
 
 export * from "./events/subjects";
