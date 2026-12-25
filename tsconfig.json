@@ -5,6 +5,8 @@
     "declaration": true,
     "strict": true,
     "esModuleInterop": true,
+    "outDir": "./build",
+    "rootDir": "./src",
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
   },
