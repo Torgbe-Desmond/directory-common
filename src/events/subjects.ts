@@ -1,6 +1,7 @@
 export enum Subjects {
   FileCreated = "file.created",
   FileDeleted = "file.deleted",
+  FileMoved = "file.moved",
 
   UserCreated = "user.created",
 
