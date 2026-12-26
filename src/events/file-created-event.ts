@@ -11,5 +11,6 @@ export interface FileCreatedEvent {
     size: number;
     publicId: string;
     resourceType: "image" | "video" | "raw" | "auto";
+    version: number;
   };
 }
